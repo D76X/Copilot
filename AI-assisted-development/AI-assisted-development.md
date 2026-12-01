@@ -17,6 +17,15 @@
 
 ---
 
+##  [Chain Agents Together](https://app.pluralsight.com/ilx/video-courses/abc09662-ba46-4266-9dd1-40ebc4d4d67b/2d6afe5e-c214-4e75-879a-7eda69af2794/60867d3a-5536-459f-b7bb-5157d878b459)  
+
+1. Loose high-level textual description by a human being
+2. The User Story Agent (USA) generates a User Story according to the business and teams rules 
+3. The Specification Agent (SA) generates a specification such as a Entity Relational Data File from the US according to the technical rules
+4. The EF-A-EG (Entity Framework Agent for Entities Genertation)
+
+---
+
 ## [Define an Agent -Demo](https://app.pluralsight.com/ilx/video-courses/abc09662-ba46-4266-9dd1-40ebc4d4d67b/2d6afe5e-c214-4e75-879a-7eda69af2794/ae140518-0f59-48a6-85f6-8cbde1992fb9)  
 
 ---

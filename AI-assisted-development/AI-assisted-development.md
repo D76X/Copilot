@@ -19,10 +19,18 @@
 
 ##  [Chain Agents Together](https://app.pluralsight.com/ilx/video-courses/abc09662-ba46-4266-9dd1-40ebc4d4d67b/2d6afe5e-c214-4e75-879a-7eda69af2794/60867d3a-5536-459f-b7bb-5157d878b459)  
 
+In this flow agents are chained one after the other. However, one of the most important 
+and useful consideration here is that a `Unit Tests Agent (UTA)` can be used 
+to `control and limit` the amount of code that is generated at each iteration.
+The `UTA` guarantees that only the code that is sufficient to pass a `human-readable test`
+is written, therefore avoiding or at least limiting the possibility of `AI slop`.
+
 1. Loose high-level textual description by a human being
 2. The User Story Agent (USA) generates a User Story according to the business and teams rules 
 3. The Specification Agent (SA) generates a specification such as a Entity Relational Data File from the US according to the technical rules
 4. The EF-A-EG (Entity Framework Agent for Entities Genertation)
+5. `Unit Tests Agent (UTA)`: this is a gate as the AI chain will write just enough code to make the test pass!
+6. What about a `Integration Tests Agent (ITA)`
 
 ---
 

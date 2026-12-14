@@ -6,7 +6,11 @@
 
 ---
 
+[How Is the Role of the IDE Changing? Answering Your Reddit Comments JetBrains](https://www.youtube.com/watch?v=Rp1eZ9mZeNY)  
+
 [Do You Still Need an IDE If Agents Write Your Code? JetBrains](https://www.youtube.com/watch?v=AHFGMkzrfwM)  
+
+---
 
 - Air inside IDEs
 
